@@ -1,0 +1,108 @@
+:root {
+  --ink: #17181a;
+  --ink-soft: #4a4c50;
+  --paper: #ffffff;
+  --mint: #dcecdb;
+  --mint-line: #b9d6b7;
+  --pink: #f7cde3;
+  --green-hi: #c9edc0;
+  --coral: #ff7171;
+  --violet: #7c4fd6;
+  --avatar-ring: #ffffff;
+
+  --font-display: 'Fredoka', sans-serif;
+  --font-body: 'Poppins', sans-serif;
+
+  --container: 1180px;
+  --radius-lg: 28px;
+  --radius-md: 18px;
+  --radius-full: 999px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-weight: 400;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.wrap {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+.eyebrow {
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  color: var(--ink-soft);
+}
+
+/* shared underline-highlight text treatment */
+.hl-pink,
+.hl-green {
+  padding: 2px 18px 6px;
+  border-radius: 50% / 50%;
+  white-space: nowrap;
+}
+
+.hl-pink {
+  background: var(--pink);
+}
+
+.hl-green {
+  background: var(--green-hi);
+}
+
+.underline-swash {
+  position: relative;
+  display: inline-block;
+}
+
+.underline-swash svg {
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 100%;
+  height: 10px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--violet);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

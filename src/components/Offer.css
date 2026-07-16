@@ -1,0 +1,94 @@
+.offer {
+  padding: 70px 0 20px;
+}
+
+.offer__heading {
+  position: relative;
+  margin-bottom: 56px;
+}
+
+.offer__heading h2 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(2.1rem, 5vw, 3.2rem);
+  margin: 0;
+  line-height: 1.18;
+}
+
+.offer__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+.offer__item {
+  display: grid;
+  grid-template-columns: 1fr 3fr auto;
+  align-items: center;
+  gap: 24px;
+  padding: 44px 4px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+  transition: background 0.2s ease;
+}
+
+.offer__item:hover {
+  background: rgba(201, 237, 192, 0.25);
+}
+
+.offer__item:hover .offer__arrow {
+  transform: translateX(6px);
+  color: var(--coral);
+}
+
+.offer__label {
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+  line-height: 1.4;
+}
+
+.offer__title-wrap {
+  position: relative;
+  display: inline-block;
+}
+
+.offer__title {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(1.6rem, 3.4vw, 2.5rem);
+  position: relative;
+  z-index: 1;
+}
+
+.offer__sticker {
+  position: absolute;
+  width: 64px;
+  height: 64px;
+  right: -20px;
+  bottom: -22px;
+  transform: rotate(-6deg);
+  z-index: 2;
+  pointer-events: none;
+}
+
+.offer__arrow {
+  font-size: 1.3rem;
+  justify-self: end;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+@media (max-width: 700px) {
+  .offer__item {
+    grid-template-columns: 1fr auto;
+    padding: 28px 4px;
+  }
+  .offer__label {
+    display: none;
+  }
+  .offer__sticker {
+    width: 44px;
+    height: 44px;
+    right: -10px;
+    bottom: -14px;
+  }
+}
